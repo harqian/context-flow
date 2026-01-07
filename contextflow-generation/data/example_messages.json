@@ -1,0 +1,27 @@
+[
+  {
+    "timestamp": "2025-10-08T10:30:00",
+    "sender": "alex",
+    "content": "Hey, did you see that new AI tool that launched? It's supposed to remember everything about you."
+  },
+  {
+    "timestamp": "2025-10-08T10:35:00",
+    "sender": "me",
+    "content": "Yeah! That's exactly what I've been thinking about. The context problem is huge."
+  },
+  {
+    "timestamp": "2025-10-07T14:20:00",
+    "sender": "jordan",
+    "content": "How's the project going? Are you still working on that AI twin thing?"
+  },
+  {
+    "timestamp": "2025-10-07T14:25:00",
+    "sender": "me",
+    "content": "Yes! Making good progress. Focusing on the core feature first - automatic context generation."
+  },
+  {
+    "timestamp": "2025-10-06T09:15:00",
+    "sender": "sam",
+    "content": "I find that I have to re-explain my whole project every time I use ChatGPT. So annoying."
+  }
+]

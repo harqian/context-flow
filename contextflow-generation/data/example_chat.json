@@ -1,0 +1,22 @@
+[
+  {
+    "role": "user",
+    "content": "Help me understand how RAG systems work",
+    "timestamp": "2025-10-08T11:00:00"
+  },
+  {
+    "role": "assistant",
+    "content": "RAG (Retrieval-Augmented Generation) systems combine retrieval with generation. They encode knowledge into vectors, then retrieve relevant information based on similarity to your query, and use that to generate better responses.",
+    "model": "claude-3"
+  },
+  {
+    "role": "user",
+    "content": "How is this different from just having a large context window?",
+    "timestamp": "2025-10-08T11:02:00"
+  },
+  {
+    "role": "assistant",
+    "content": "Context windows are limited and expensive. RAG lets you search through unlimited amounts of data and only pull in what's relevant. It's more scalable and efficient.",
+    "model": "claude-3"
+  }
+]

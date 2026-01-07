@@ -1,0 +1,17 @@
+2025.10.8 - Learning about AI context windows
+
+Been thinking a lot about how LLMs lose context. The issue is that every time you start a new conversation, you have to re-explain everything. This is really inefficient.
+
+I wonder if there's a way to automatically give AI systems the context they need without me having to type it all out every time.
+
+2025.10.7 - Building productivity tools
+
+Started working on a new project today. Want to build something that helps people be more productive with AI tools. The key insight is that personalization matters - generic responses aren't as useful.
+
+Need to research RAG systems more. They seem to be the standard approach for this kind of thing.
+
+2025.10.5 - Conversation with friend about AI
+
+Talked to someone about AI assistants today. They mentioned they don't use them much because it feels like too much work to get good answers. You have to write long prompts.
+
+This validates my hypothesis - there's a real pain point here around context and ease of use.

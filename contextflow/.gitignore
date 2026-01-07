@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# ChromaDB storage
+data/chroma_db/
+data/context_files/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
